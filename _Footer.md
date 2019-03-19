@@ -1,0 +1,1 @@
+copyright jinyPHP all right reserved. create by hojinlee
