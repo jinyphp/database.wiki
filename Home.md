@@ -1,1 +1,4 @@
-# jinyPHP Database
+# jinyPHP 데이터베이스
+`jinydb`는 지니PHP에서 같이 배포되는 쿼리빌더 입니다. 
+
+Raw쿼리를 직접 실행을 하거나, 쿼리 빌더를 통하여 SQL을 생성하여 실행을 할 수 있습니다.
