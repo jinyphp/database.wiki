@@ -1,4 +1,3 @@
-# 테이블생성
 기본적으로 `데이터베이스`를 사용하기 위해서는 먼저 `테이블`이 생성되어 있어야 합니다.
 `jinyDB`는 다양한 방식으로 테이블을 생성할 수 있습니다.
 
@@ -260,10 +259,14 @@ print_r($desc);
 ## 테이블 확인
 테이블 중복 및 존재여부를 확인할 수 있습니다.
 
+실습예제 : table_exist.php
 ```php
-$tables = $db->show('TABLES');
-if ($db->isTable($this->_table, $tables)) {
-    echo "중복 테이블: 생성을 할 수 없습니다.";
-    exit;
+/**
+ * board 테이블 존재 여부를 확인합니다.
+ */
+if($db->isTable('board')) {
+    echo "테이블이 존재합니다.";
+} else {
+    echo "테이블이 없습니다.";
 }
 ```
