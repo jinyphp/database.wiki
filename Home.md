@@ -9,6 +9,7 @@ Raw쿼리를 직접 실행을 하거나, 쿼리 빌더를 통하여 SQL을 생�
 * [목록](select)
 * [테이블](table)
 * [갱신](update)
+* [삭제](delete)
 
 
 

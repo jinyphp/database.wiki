@@ -11,7 +11,7 @@
 /**
  * 데이터를 수정합니다.
  */
-$stmt = $db->execute("UPDATE board SET title='abcd' where id=1");
+$db->execute("UPDATE board SET title='abcd' where id=1");
 ```
 
 직접 sql 문장과 값을 입력하여 데이터를 갱신 합니다.
@@ -95,9 +95,18 @@ echo $query;
 $builder->run($data);
 ```
 
+---
+
+## 테이블 자동생성
+갱신요청시 테이블이 없는 경우 자동으로 테이블을 생성합니다.
 
 
+## 필드 생성
+필드를 자동 추가하여 데이터를 갱신합니다.
 
+```php
+$builder->fieldAuto()->run($data);
+```
 
 
 
